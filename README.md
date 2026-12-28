@@ -19,12 +19,12 @@ This project uses [hatch](https://hatch.pypa.io/) for a few things:
 if there's no config yet, the script will create an example one for you. Simply edit that one with your preferred values.
 
 ## systemd service
-simply replace the relevant paths in `riedlersdevbot.service` and drop the file into /etc/systemd/system/ .
+set `WorkingDirectory` in `riedlersdevbot.service` to the directory containing your config and database. Make sure the Python interpreter in `ExecStart` has the bot installed (use the absolute path to your virtual environment's Python if applicable). Then drop the file into /etc/systemd/system/ .
 
 uncomment and set the user field if your setup doesn't work system-wide.
 
 ## OpenRC service
-replace relevant paths and the user in `riedlersdevbot.rcservice` and drop the file as `riedlersdevbot` into /etc/init.d/ .
+set `directory` in `riedlersdevbot.rcservice` to the directory containing your config and database. Set `command` to the Python interpreter with the bot installed and adjust `command_user`. Then drop the file as `riedlersdevbot` into /etc/init.d/ .
 
 ## commands:
 

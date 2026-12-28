@@ -1,7 +1,8 @@
 #!/sbin/openrc-run
 
 command="/usr/bin/python3"
-command_args="/path/to/dev_meme_bot/main.py"
+command_args="-m dev_meme_bot"
+directory="/path/to/dev_meme_bot/"
 command_background=true
 command_user="riedler:riedler"
 pidfile="/run/${RC_SVCNAME}.pid"

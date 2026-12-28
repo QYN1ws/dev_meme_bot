@@ -5,7 +5,7 @@ After=network.target
 
 [Service]
 Type=simple
-ExecStart=python3 /path/to/dev_meme_bot/main.py
+ExecStart=python3 -m dev_meme_bot
 WorkingDirectory=/path/to/dev_meme_bot/
 #User=riedler
 Restart=always
